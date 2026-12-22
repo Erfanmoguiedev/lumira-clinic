@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>لومیرا | کلینیک زیبایی و لیزر · نمونهٔ نمایشی</title>
+  <meta name="description" content="لومیرا، نمونهٔ نمایشی یک کلینیک زیبایی و لیزر در تهران؛ خدمات پوست، لیزر موهای زائد، پزشکان، گالری و تعرفه‌های نمایشی.">
+  <meta name="theme-color" content="#F8F5F0">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">پرش به محتوای اصلی</a>
+
+  <div class="demo-bar" role="note">
+    <p>این وب‌سایت یک نمونهٔ نمایشی است؛ خدمات، پزشکان، تعرفه‌ها و نظرات واقعی نیستند.</p>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="#home" aria-label="لومیرا، کلینیک زیبایی؛ بازگشت به ابتدای صفحه">
+        <svg class="brand__mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" focusable="false">
+          <path d="M5 23a11 11 0 0 1 22 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <path d="M2.5 23h27" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="16" cy="23" r="2.1" fill="currentColor"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__latin" lang="en" dir="ltr">LUMIRA</span>
+          <span class="brand__fa">کلینیک زیبایی</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="site-menu" aria-label="ناوبری اصلی">
+        <button class="nav__close" type="button" aria-label="بستن منو">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#home">صفحه اصلی</a></li>
+          <li><a class="nav__link" href="#services">خدمات زیبایی</a></li>
+          <li><a class="nav__link" href="#laser">لیزر موهای زائد</a></li>
+          <li><a class="nav__link" href="#doctors">پزشکان</a></li>
+          <li><a class="nav__link" href="#gallery">گالری</a></li>
+          <li><a class="nav__link" href="#about">درباره ما</a></li>
+          <li><a class="nav__link" href="#contact">تماس با ما</a></li>
+        </ul>
+        <button class="btn btn--primary nav__cta" type="button" data-open-booking>رزرو نوبت</button>
+        <p class="nav__meta">تهران، ولنجک · شنبه تا چهارشنبه، ۱۰ تا ۲۰<br><span>نسخهٔ نمایشی</span></p>
+      </nav>
+
+      <button class="btn btn--primary header__cta" type="button" data-open-booking>رزرو نوبت</button>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="باز کردن منو">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+  <div class="nav-backdrop" hidden></div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home" tabindex="-1" aria-labelledby="hero-title">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <h1 class="hero__title" id="hero-title">زیبایی، آغاز حس خوب توست</h1>
+          <p class="hero__lead" data-reveal style="--delay: 60ms">در لومیرا، زیبایی طبیعی شما با دانش تخصصی، تجهیزات پیشرفته و مراقبت حرفه‌ای همراه می‌شود.</p>
+          <div class="hero__actions" data-reveal style="--delay: 140ms">
+            <button class="btn btn--primary btn--lg" type="button" data-open-booking>رزرو مشاوره</button>
+            <a class="btn btn--secondary btn--lg" href="#services">مشاهده خدمات</a>
+          </div>
+          <p class="hero__note" data-reveal style="--delay: 220ms">مشاوره‌ها و نوبت‌ها در این نسخه نمایشی‌اند؛ هیچ اطلاعات واقعی ثبت نمی‌شود.</p>
+        </div>
+
+        <figure class="hero__figure" data-reveal style="--delay: 100ms">
+          <div class="hero__frame">
+            <img class="hero__img" src="assets/images/hero-portrait.jpg" width="1200" height="1800" alt="پرترهٔ نمایشی زنی با پوست شفاف و لباس سفید در نور گرم و پس‌زمینهٔ کرم" fetchpriority="high" decoding="async">
+          </div>
+          <figcaption class="hero__caption">تصویر نمایشی، مراقبت پوست و زیبایی</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== INTRO / ABOUT ===================== -->
+    <section class="section intro" id="about" tabindex="-1" aria-labelledby="intro-title">
+      <div class="wrap">
+        <div class="intro__top">
+          <h2 class="section-title intro__title" id="intro-title" data-reveal>دربارهٔ لومیرا</h2>
+          <p class="intro__note" data-reveal style="--delay: 90ms">لومیرا یک کلینیک زیبایی و لیزر است؛ جایی آرام برای مراقبت از پوست، لیزر مو‌های زائد و برگشتن به حس خوبِ خودت. همه‌چیز با یک گفت‌وگوی ساده شروع می‌شود.</p>
+        </div>
+
+        <dl class="facts" data-reveal style="--delay: 120ms">
+          <div class="facts__item">
+            <dt>۶ خدمت</dt>
+            <dd>پوست، لیزر، بدن و مشاوره</dd>
+          </div>
+          <div class="facts__item">
+            <dt>۳ پزشک</dt>
+            <dd>تیم نمایشی لومیرا</dd>
+          </div>
+          <div class="facts__item">
+            <dt>۱۰ تا ۲۰</dt>
+            <dd>شنبه تا چهارشنبه، پذیرش نمایشی</dd>
+          </div>
+          <div class="facts__item">
+            <dt>ولنجک</dt>
+            <dd>تهران، نشانی نمایشی</dd>
+          </div>
+        </dl>
+
+        <div class="intro__bottom">
+          <figure class="intro__figure" data-reveal>
+            <img src="assets/images/clinic-lounge.jpg" width="1100" height="1955" loading="lazy" decoding="async" alt="فضای آرام و روشن لانژ کلینیک با مبل منحنی، میز سنگی و گیاهان سبز، تصویر نمایشی">
+            <figcaption>لانژ لومیرا، فضای نمایشی</figcaption>
+          </figure>
+
+          <div class="intro__approach" data-reveal style="--delay: 120ms">
+            <h3 class="intro__subtitle">رویکرد ما</h3>
+            <ul class="approach">
+              <li>
+                <p class="approach__title">گفت‌وگوی اولیه، بدون عجله</p>
+                <p class="approach__text">اول گوش می‌دهیم؛ بعد پیشنهاد می‌دهیم.</p>
+              </li>
+              <li>
+                <p class="approach__title">برنامهٔ شخصی، نه نسخهٔ تکراری</p>
+                <p class="approach__text">هر پوست و هر دغدغه، مسیر خودش را دارد.</p>
+              </li>
+              <li>
+                <p class="approach__title">پیگیری بعد از جلسه</p>
+                <p class="approach__text">مراقبت خانگی را ساده و روشن توضیح می‌دهیم.</p>
+              </li>
+            </ul>
+            <a class="text-link" href="#services">خدمات زیبایی را ببین</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES + TREATMENT FINDER ===================== -->
+    <section class="section services" id="services" tabindex="-1" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="services__head">
+          <h2 class="section-title" id="services-title" data-reveal>خدمات زیبایی</h2>
+          <p class="services__lead" data-reveal style="--delay: 80ms">شش مسیر مراقبتی برای پوست، بدن و آرامش. روی هر خدمت کلیک کن تا جزئیات، مدت و تعرفهٔ نمایشی آن را ببینی.</p>
+        </div>
+
+        <div class="finder" data-reveal style="--delay: 100ms">
+          <div class="finder__intro">
+            <h3 class="finder__title">کدام مراقبت مناسب توست؟</h3>
+            <p class="finder__hint">یک گزینه را انتخاب کن تا پیشنهاد نمایشی را ببینی. این راهنما جای مشاورهٔ تخصصی را نمی‌گیرد.</p>
+          </div>
+          <div class="finder__options" role="group" aria-label="انتخاب دغدغهٔ نمایشی">
+            <button class="finder__chip" type="button" data-concern="dry" aria-pressed="false">خشکی و کدری پوست</button>
+            <button class="finder__chip" type="button" data-concern="spots" aria-pressed="false">لک و جوان‌سازی</button>
+            <button class="finder__chip" type="button" data-concern="hair" aria-pressed="false">موهای زائد</button>
+            <button class="finder__chip" type="button" data-concern="tension" aria-pressed="false">خستگی و گرفتگی صورت</button>
+            <button class="finder__chip" type="button" data-concern="body" aria-pressed="false">مراقبت پوست بدن</button>
+            <button class="finder__chip" type="button" data-concern="unsure" aria-pressed="false">نمی‌دانم از کجا شروع کنم</button>
+          </div>
+          <noscript>
+            <p class="finder__fallback">این راهنمای تعاملی برای کار کردن به جاوااسکریپت نیاز دارد؛ خدمات را در ادامه ببین و برای جزئیات روی نام هر خدمت کلیک کن.</p>
+          </noscript>
+          <div class="finder__result" id="finder-result" aria-live="polite" hidden>
+            <div class="finder__result-text">
+              <p class="finder__result-label">پیشنهاد نمایشی</p>
+              <p class="finder__result-name" id="finder-name"></p>
+              <p class="finder__result-reason" id="finder-reason"></p>
+            </div>
+            <div class="finder__result-actions">
+              <button class="btn btn--secondary" type="button" id="finder-details">جزئیات خدمت</button>
+              <button class="btn btn--primary" type="button" id="finder-book">رزرو مشاوره</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="services__wall">
+          <article class="service-tile service-tile--1" data-service="facial">
+            <div class="service-tile__media">
+              <img src="assets/images/facial-brush.jpg" width="1000" height="667" loading="lazy" decoding="async" alt="پاک‌سازی و مراقبت صورت با برس نرم در فضای نمایشی کلینیک">
+            </div>
+            <div class="service-tile__body">
+              <h3 class="service-tile__title"><button class="service-tile__open" type="button" data-service-open="facial" aria-haspopup="dialog">مراقبت و آبرسانی پوست</button></h3>
+              <p class="service-tile__desc">فیشیال ملایم برای پوست‌های خشک و خسته؛ پاک‌سازی، لایه‌برداری بسیار سبک و ماسک آبرسان.</p>
+              <p class="service-tile__meta"><span>۴۵ دقیقه</span><span class="service-tile__cue">جزئیات خدمت</span></p>
+            </div>
+          </article>
+
+          <article class="service-tile service-tile--2" data-service="rejuvenation">
+            <div class="service-tile__media">
+              <img src="assets/images/skin-treatment.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="درمان صورت با دستگاه روی گونهٔ مراجع در فضای نمایشی کلینیک">
+            </div>
+            <div class="service-tile__body">
+              <h3 class="service-tile__title"><button class="service-tile__open" type="button" data-service-open="rejuvenation" aria-haspopup="dialog">جوان‌سازی و رفع لک</button></h3>
+              <p class="service-tile__desc">میکرونیدلینگ یا درمان لک با نور، بر اساس تشخیص جلسهٔ مشاوره و با برنامه‌ای تدریجی.</p>
+              <p class="service-tile__meta"><span>۶۰ دقیقه</span><span class="service-tile__cue">جزئیات خدمت</span></p>
+            </div>
+          </article>
+
+          <article class="service-tile service-tile--3" data-service="laser">
+            <div class="service-tile__media">
+              <img src="assets/images/laser-treatment.jpg" width="1100" height="733" loading="lazy" decoding="async" alt="انجام لیزر موهای زائد زیر بغل با دستگاه و دستکش صورتی، تصویر نمایشی">
+            </div>
+            <div class="service-tile__body">
+              <h3 class="service-tile__title"><button class="service-tile__open" type="button" data-service-open="laser" aria-haspopup="dialog">لیزر موهای زائد</button></h3>
+              <p class="service-tile__desc">جلسات منظم با دستگاه نمایشی؛ از مشاوره و تست پچ تا مراقبت بعد از جلسه، با توضیح روشن.</p>
+              <p class="service-tile__meta"><span>۲۰ تا ۴۵ دقیقه</span><span class="service-tile__cue">جزئیات خدمت</span></p>
+            </div>
+          </article>
+
+          <article class="service-tile service-tile--4" data-service="body">
+            <div class="service-tile__media">
+              <img src="assets/images/spa-room.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="اتاق درمان آرام با تخت مرتب، حولهٔ پیچیده و آینهٔ طلایی، تصویر نمایشی">
+            </div>
+            <div class="service-tile__body">
+              <h3 class="service-tile__title"><button class="service-tile__open" type="button" data-service-open="body" aria-haspopup="dialog">مراقبت پوست بدن</button></h3>
+              <p class="service-tile__desc">پیلینگ بدن و ماسک آرام‌بخش برای لطافت و شادابی پوست؛ مناسب بازوها، پشت و پاها.</p>
+              <p class="service-tile__meta"><span>۶۰ دقیقه</span><span class="service-tile__cue">جزئیات خدمت</span></p>
+            </div>
+          </article>
+
+          <article class="service-tile service-tile--5" data-service="consult">
+            <div class="service-tile__media">
+              <img src="assets/images/corridor.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="راهروی شیشه‌ای و روشن کلینیک با گلدان سبز، تصویر نمایشی">
+            </div>
+            <div class="service-tile__body">
+              <h3 class="service-tile__title"><button class="service-tile__open" type="button" data-service-open="consult" aria-haspopup="dialog">مشاوره و طراحی درمان</button></h3>
+              <p class="service-tile__desc">گفت‌وگویی آرام دربارهٔ پوست، سابقهٔ مراقبت‌ها و انتظارها؛ خروجی یک برنامهٔ ساده و واقع‌گراست.</p>
+              <p class="service-tile__meta"><span>۳۰ دقیقه</span><span class="service-tile__cue">جزئیات خدمت</span></p>
+            </div>
+          </article>
+
+          <article class="service-tile service-tile--6" data-service="massage">
+            <div class="service-tile__media">
+              <img src="assets/images/facial-massage.jpg" width="1000" height="667" loading="lazy" decoding="async" alt="ماساژ آرام صورت با پد پنبه‌ای روی دست‌های درمانگر، تصویر نمایشی">
+            </div>
+            <div class="service-tile__body">
+              <h3 class="service-tile__title"><button class="service-tile__open" type="button" data-service-open="massage" aria-haspopup="dialog">ماساژ صورت و گردن</button></h3>
+              <p class="service-tile__desc">ماساژ آرامش‌بخش برای رفع گرفتگی دور چشم، فک و گردن؛ بدون تجهیزات، فقط دست‌های آرام.</p>
+              <p class="service-tile__meta"><span>۳۰ دقیقه</span><span class="service-tile__cue">جزئیات خدمت</span></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LASER ===================== -->
+    <section class="section section--dark laser" id="laser" tabindex="-1" aria-labelledby="laser-title">
+      <div class="wrap laser__grid">
+        <div class="laser__copy">
+          <h2 class="section-title" id="laser-title" data-reveal>لیزر موهای زائد</h2>
+          <p class="laser__lead" data-reveal style="--delay: 70ms">در لومیرا، لیزر موهای زائد با دستگاه‌های نمایشی و پروتکلی شخصی‌شده انجام می‌شود؛ از مشاوره و تست پچ تا مراقبت بعد از جلسه، همه‌چیز با توضیح روشن و بدون عجله پیش می‌رود.</p>
+
+          <h3 class="laser__subtitle" data-reveal>یک جلسه چطور می‌گذرد؟</h3>
+          <ol class="steps">
+            <li class="steps__item" data-reveal>
+              <p class="steps__title">مشاوره و تست پچ</p>
+              <p class="steps__text">دربارهٔ پوست، سابقه و انتظارهایت حرف می‌زنیم و یک تست کوچک انجام می‌دهیم.</p>
+            </li>
+            <li class="steps__item" data-reveal style="--delay: 60ms">
+              <p class="steps__title">جلسهٔ لیزر</p>
+              <p class="steps__text">با دستگاه نمایشی و تنظیمات شخصی، نواحی موردنظر با دقت درمان می‌شوند.</p>
+            </li>
+            <li class="steps__item" data-reveal style="--delay: 120ms">
+              <p class="steps__title">فاصلهٔ جلسات</p>
+              <p class="steps__text">جلسات معمولاً هر ۴ تا ۶ هفته تکرار می‌شوند تا نتیجهٔ تدریجی دیده شود.</p>
+            </li>
+            <li class="steps__item" data-reveal style="--delay: 180ms">
+              <p class="steps__title">مراقبت بعد از جلسه</p>
+              <p class="steps__text">خنک‌سازی، ضدآفتاب و دوری چندروزه از آفتاب و سونا را جدی بگیر.</p>
+            </li>
+          </ol>
+
+          <div class="laser__actions" data-reveal>
+            <button class="btn btn--primary btn--lg" type="button" data-open-booking data-service="laser">رزرو مشاورهٔ لیزر</button>
+            <button class="text-link text-link--light" type="button" data-service-open="laser" aria-haspopup="dialog">جزئیات خدمت لیزر</button>
+          </div>
+          <p class="laser__note" data-reveal>تعداد جلسات و نتیجه بین افراد متفاوت است. این بخش نمایشی است و جایگزین مشاورهٔ پزشکی نمی‌شود.</p>
+        </div>
+
+        <div class="laser__media">
+          <figure class="laser__figure laser__figure--main" data-reveal>
+            <img src="assets/images/laser-treatment.jpg" width="1100" height="733" loading="lazy" decoding="async" alt="انجام لیزر موهای زائد زیر بغل با دستگاه و دستکش صورتی، تصویر نمایشی">
+          </figure>
+          <figure class="laser__figure laser__figure--small" data-reveal style="--delay: 120ms">
+            <img src="assets/images/laser-facial.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="لیزر ناحیهٔ صورت با هندپیس سفید و دستکش آبی، تصویر نمایشی">
+          </figure>
+          <p class="laser__caption" data-reveal>تصاویر نمایشی از فرایند لیزر</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DOCTORS ===================== -->
+    <section class="section doctors" id="doctors" tabindex="-1" aria-labelledby="doctors-title">
+      <div class="wrap">
+        <div class="doctors__head">
+          <h2 class="section-title" id="doctors-title" data-reveal>پزشکان لومیرا</h2>
+          <p class="doctors__lead" data-reveal style="--delay: 80ms">سه متخصص نمایشی با تمرکزهای متفاوت. این پرتره‌ها، نام‌ها و اطلاعات ساختگی‌اند و فقط برای نمایش ساختار معرفی تیم در این نمونه آمده‌اند.</p>
+        </div>
+
+        <div class="doctors__grid">
+          <article class="doctor doctor--1" data-reveal>
+            <div class="doctor__media">
+              <img src="assets/images/doctor-niloofar.jpg" width="900" height="1350" loading="lazy" decoding="async" alt="پرترهٔ نمایشی دکتر نیلوفر احمدی با روپوش سفید و موهای تیره">
+            </div>
+            <div class="doctor__info">
+              <h3 class="doctor__name">دکتر نیلوفر احمدی</h3>
+              <p class="doctor__role">متخصص پوست و زیبایی (نمایشی)</p>
+              <p class="doctor__bio">تمرکز او بر مراقبت پوست، برنامه‌های آبرسانی و مسیرهای تدریجی جوان‌سازی است؛ با زبان ساده توضیح می‌دهد و برای هر تصمیم وقت می‌گذارد.</p>
+              <p class="doctor__focus">تمرکز: پوست، آبرسانی، جوان‌سازی</p>
+            </div>
+          </article>
+
+          <article class="doctor doctor--2" data-reveal style="--delay: 90ms">
+            <div class="doctor__media">
+              <img src="assets/images/doctor-sara.jpg" width="900" height="1350" loading="lazy" decoding="async" alt="پرترهٔ نمایشی دکتر سارا کاظمی با عینک و روپوش سفید در فضای روشن">
+            </div>
+            <div class="doctor__info">
+              <h3 class="doctor__name">دکتر سارا کاظمی</h3>
+              <p class="doctor__role">متخصص لیزر و درمان‌های نور (نمایشی)</p>
+              <p class="doctor__bio">پیگیری جلسات لیزر موهای زائد و درمان لک با نور، با تأکید بر مشاورهٔ اولیه، تست پچ و مراقبت دقیق بعد از جلسه.</p>
+              <p class="doctor__focus">تمرکز: لیزر، درمان لک</p>
+            </div>
+          </article>
+
+          <article class="doctor doctor--3" data-reveal style="--delay: 180ms">
+            <div class="doctor__media">
+              <img src="assets/images/doctor-arash.jpg" width="900" height="1350" loading="lazy" decoding="async" alt="پرترهٔ نمایشی دکتر آرش نوابی با روپوش سفید و دست‌های ضربدری روی سینه">
+            </div>
+            <div class="doctor__info">
+              <h3 class="doctor__name">دکتر آرش نوابی</h3>
+              <p class="doctor__role">متخصص پوست و مو (نمایشی)</p>
+              <p class="doctor__bio">بررسی سلامت پوست و مو و طراحی برنامه‌های مراقبت خانگی؛ با نگاهی ساده و بدون وعده‌های بزرگ.</p>
+              <p class="doctor__focus">تمرکز: پوست، مو، مراقبت خانگی</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section class="section gallery" id="gallery" tabindex="-1" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="gallery__grid" id="gallery-grid">
+          <div class="gallery__head" data-reveal>
+            <h2 class="gallery__title" id="gallery-title">گالری<br>لومیرا</h2>
+            <p class="gallery__text">قبل از رزرو، فضای نمایشی کلینیک و جزئیات مراقبت را از نزدیک ببین؛ برای بزرگ‌نمایی، روی هر تصویر کلیک کن.</p>
+            <button class="text-link" type="button" data-lightbox-open="0">تماشای همهٔ تصاویر</button>
+            <p class="gallery__note">تصاویر از Pexels و جنبهٔ نمایشی دارند.</p>
+          </div>
+
+          <button class="gallery__item gallery__item--1" type="button" data-lightbox-index="0" data-gallery-title="اتاق درمان" aria-haspopup="dialog" aria-label="بزرگ‌نمایی تصویر: اتاق درمان">
+            <img src="assets/images/treatment-room.jpg" width="1000" height="1501" loading="lazy" decoding="async" alt="اتاق درمان روشن با تخت مرتب و آینه‌های گرد با نور گرم، تصویر نمایشی">
+          </button>
+          <button class="gallery__item gallery__item--2" type="button" data-lightbox-index="1" data-gallery-title="لیزر صورت" aria-haspopup="dialog" aria-label="بزرگ‌نمایی تصویر: لیزر صورت">
+            <img src="assets/images/laser-facial.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="جلسهٔ لیزر ناحیهٔ صورت با هندپیس سفید و دستکش آبی، تصویر نمایشی">
+          </button>
+          <button class="gallery__item gallery__item--3" type="button" data-lightbox-index="2" data-gallery-title="ماساژ آرام صورت" aria-haspopup="dialog" aria-label="بزرگ‌نمایی تصویر: ماساژ آرام صورت">
+            <img src="assets/images/massage-closeup.jpg" width="1400" height="1965" loading="lazy" decoding="async" alt="دست‌های درمانگر در حال ماساژ آرام پیشانی و صورت، تصویر نمایشی">
+          </button>
+          <button class="gallery__item gallery__item--4" type="button" data-lightbox-index="3" data-gallery-title="راهروی ورودی" aria-haspopup="dialog" aria-label="بزرگ‌نمایی تصویر: راهروی ورودی">
+            <img src="assets/images/corridor.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="راهروی شیشه‌ای و روشن کلینیک با درهای کشویی و گلدان سبز، تصویر نمایشی">
+          </button>
+          <button class="gallery__item gallery__item--5" type="button" data-lightbox-index="4" data-gallery-title="لانژ انتظار" aria-haspopup="dialog" aria-label="بزرگ‌نمایی تصویر: لانژ انتظار">
+            <img src="assets/images/clinic-lounge.jpg" width="1100" height="1955" loading="lazy" decoding="async" alt="لانژ روشن با مبل منحنی سفید، میز سنگی و گیاهان سبز، تصویر نمایشی">
+          </button>
+          <button class="gallery__item gallery__item--6" type="button" data-lightbox-index="5" data-gallery-title="دستگاه لیزر" aria-haspopup="dialog" aria-label="بزرگ‌نمایی تصویر: دستگاه لیزر">
+            <img src="assets/images/laser-device.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="اتاق درمان با دستگاه لیزر و تخت مرتب در نور روشن، تصویر نمایشی">
+          </button>
+          <button class="gallery__item gallery__item--7" type="button" data-lightbox-index="6" data-gallery-title="اتاق مراقبت" aria-haspopup="dialog" aria-label="بزرگ‌نمایی تصویر: اتاق مراقبت">
+            <img src="assets/images/spa-room.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="اتاق مراقبت آرام با تخت مرتب، حولهٔ پیچیده و آینهٔ طلایی، تصویر نمایشی">
+          </button>
+          <button class="gallery__item gallery__item--8" type="button" data-lightbox-index="7" data-gallery-title="مراقبت پوست" aria-haspopup="dialog" aria-label="بزرگ‌نمایی تصویر: مراقبت پوست">
+            <img src="assets/images/facial-brush.jpg" width="1000" height="667" loading="lazy" decoding="async" alt="مراقبت و پاک‌سازی صورت با برس نرم روی پوست، تصویر نمایشی">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRICING ===================== -->
+    <section class="section pricing" id="pricing" tabindex="-1" aria-labelledby="pricing-title">
+      <div class="wrap pricing__grid">
+        <div class="pricing__aside">
+          <h2 class="section-title pricing__title" id="pricing-title" data-reveal>تعرفهٔ خدمات</h2>
+          <p class="pricing__note" data-reveal style="--delay: 70ms">همهٔ قیمت‌ها نمایشی‌اند و فقط برای نشان‌دادن ساختار تعرفه آمده‌اند؛ تعرفهٔ واقعی پس از مشاوره تعیین می‌شود.</p>
+          <figure class="pricing__figure" data-reveal style="--delay: 120ms">
+            <img src="assets/images/spa-room.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="تخت مرتب اتاق مراقبت با حولهٔ سفید و شمع، تصویر نمایشی">
+          </figure>
+          <button class="text-link" type="button" data-open-booking data-reveal>رزرو مشاورهٔ نمایشی</button>
+        </div>
+
+        <div class="pricing__list">
+          <div class="price-col">
+            <section class="price-group" aria-labelledby="price-skin">
+              <h3 class="price-group__title" id="price-skin">پوست و صورت</h3>
+              <p class="price-group__unit">قیمت به تومان · نمایشی</p>
+              <ul class="price-group__items">
+                <li class="price-row">
+                  <p class="price-row__line"><span class="price-row__name">فیشیال آبرسان</span><span class="price-row__value">۲٬۴۰۰٬۰۰۰</span></p>
+                  <p class="price-row__desc">پاک‌سازی، ماسک و سرم آبرسان برای پوست خشک</p>
+                </li>
+                <li class="price-row">
+                  <p class="price-row__line"><span class="price-row__name">فیشیال روشن‌کننده</span><span class="price-row__value">۲٬۹۰۰٬۰۰۰</span></p>
+                  <p class="price-row__desc">مراقبت ملایم برای شفافیت و یکدستی پوست</p>
+                </li>
+                <li class="price-row">
+                  <p class="price-row__line"><span class="price-row__name">ماسک تخصصی آرام‌بخش</span><span class="price-row__value">۱٬۶۰۰٬۰۰۰</span></p>
+                  <p class="price-row__desc">ماسک تسکین‌دهنده برای پوست‌های حساس</p>
+                </li>
+                <li class="price-row">
+                  <p class="price-row__line"><span class="price-row__name">مشاورهٔ پوست</span><span class="price-row__value">۴۵۰٬۰۰۰</span></p>
+                  <p class="price-row__desc">گفت‌وگو و طراحی برنامهٔ مراقبت خانگی</p>
+                </li>
+              </ul>
+            </section>
+
+            <section class="price-group" aria-labelledby="price-body">
+              <h3 class="price-group__title" id="price-body">بدن و آرامش</h3>
+              <p class="price-group__unit">قیمت به تومان · نمایشی</p>
+              <ul class="price-group__items">
+                <li class="price-row">
+                  <p class="price-row__line"><span class="price-row__name">پیلینگ بدن</span><span class="price-row__value">۲٬۶۰۰٬۰۰۰</span></p>
+                  <p class="price-row__desc">لایه‌برداری ملایم برای لطافت پوست بدن</p>
+                </li>
+                <li class="price-row">
+                  <p class="price-row__line"><span class="price-row__name">ماساژ صورت و گردن</span><span class="price-row__value">۱٬۹۰۰٬۰۰۰</span></p>
+                  <p class="price-row__desc">ماساژ آرامش‌بخش برای رفع گرفتگی‌های روزمره</p>
+                </li>
+                <li class="price-row">
+                  <p class="price-row__line"><span class="price-row__name">ماساژ بدن</span><span class="price-row__value">۲٬۸۰۰٬۰۰۰</span></p>
+                  <p class="price-row__desc">ماساژ کامل بدن با روغن‌های ملایم</p>
+                </li>
+              </ul>
+            </section>
+          </div>
+
+          <div class="price-col">
+            <section class="price-group" aria-labelledby="price-rejuv">
+              <h3 class="price-group__title" id="price-rejuv">جوان‌سازی</h3>
+              <p class="price-group__unit">قیمت به تومان · نمایشی</p>
+              <ul class="price-group__items">
+                <li class="price-row">
+                  <p class="price-row__line"><span class="price-row__name">میکرونیدلینگ</span><span class="price-row__value">۳٬۸۰۰٬۰۰۰</span></p>
+                  <p class="price-row__desc">برنامهٔ تدریجی برای بافت و شفافیت پوست</p>
+                </li>
+                <li class="price-row">
+                  <p class="price-row__line"><span class="price-row__name">درمان لک با نور</span><span class="price-row__value">۳٬۲۰۰٬۰۰۰</span></p>
+                  <p class="price-row__desc">جلسهٔ نور با تنظیمات شخصی و مراقبت بعدی</p>
+                </li>
+              </ul>
+            </section>
+
+            <section class="price-group" aria-labelledby="price-laser">
+              <h3 class="price-group__title" id="price-laser">لیزر موهای زائد</h3>
+              <p class="price-group__unit">قیمت به تومان · نمایشی</p>
+              <ul class="price-group__items">
+                <li class="price-row">
+                  <p class="price-row__line"><span class="price-row__name">ناحیهٔ کوچک</span><span class="price-row__value">۱٬۲۰۰٬۰۰۰</span></p>
+                  <p class="price-row__desc">مثلاً لب بالا، چانه یا زیر بغل</p>
+                </li>
+                <li class="price-row">
+                  <p class="price-row__line"><span class="price-row__name">ناحیهٔ متوسط</span><span class="price-row__value">۲٬۲۰۰٬۰۰۰</span></p>
+                  <p class="price-row__desc">مثلاً ساق پا، بازو یا بیکینی</p>
+                </li>
+                <li class="price-row">
+                  <p class="price-row__line"><span class="price-row__name">فول‌بادی</span><span class="price-row__value">۴٬۸۰۰٬۰۰۰</span></p>
+                  <p class="price-row__desc">پوشش کامل نواحی بدن در یک جلسه</p>
+                </li>
+              </ul>
+            </section>
+
+            <p class="pricing__disclaimer">اعداد بالا ساختگی‌اند و مبنای پرداخت واقعی نیستند. پیش از انتشار وب‌سایت، تعرفه‌ها باید با کلینیک واقعی هماهنگ و جایگزین شوند.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS SLIDER ===================== -->
+    <section class="testimonials" id="testimonials" tabindex="-1" aria-labelledby="testimonials-title">
+      <div class="slider" id="testimonial-slider" role="region" aria-roledescription="اسلایدر" aria-label="نظرات مراجعان نمایشی">
+        <div class="slider__head wrap">
+          <h2 class="testimonials__title" id="testimonials-title">تجربهٔ مراجعان</h2>
+          <p class="testimonials__note">نظرها نمایشی‌اند و مربوط به مراجع واقعی نیستند.</p>
+        </div>
+
+        <div class="slider__viewport" id="slider-viewport">
+          <article class="slide is-active" data-slide="0" role="group" aria-roledescription="اسلاید" aria-label="۱ از ۳">
+            <img class="slide__img" src="assets/images/spa-room.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="اتاق آرام مراقبت با تخت مرتب و نور گرم، تصویر نمایشی">
+            <div class="slide__overlay" aria-hidden="true"></div>
+            <div class="slide__inner wrap">
+              <div class="slide__content">
+                <blockquote class="slide__quote">
+                  <p>«از اولین مشاوره، همه‌چیز آرام و شفاف توضیح داده شد. حس کردم وقت کافی برای پرسیدن سؤال‌هایم داشتم.»</p>
+                </blockquote>
+                <p class="slide__cite"><span class="slide__name">مریم ر.</span><span class="slide__role">مراجع نمایشی، جلسهٔ آبرسانی پوست</span></p>
+              </div>
+            </div>
+          </article>
+
+          <article class="slide" data-slide="1" role="group" aria-roledescription="اسلاید" aria-label="۲ از ۳" aria-hidden="true">
+            <img class="slide__img" src="assets/images/massage-closeup.jpg" width="1400" height="1965" loading="lazy" decoding="async" alt="ماساژ آرام صورت و پیشانی در نور نرم، تصویر نمایشی">
+            <div class="slide__overlay" aria-hidden="true"></div>
+            <div class="slide__inner wrap">
+              <div class="slide__content">
+                <blockquote class="slide__quote">
+                  <p>«فضای کلینیک بیشتر شبیه یک خانهٔ آرام است تا یک مطب. بعد از هر جلسه با حس سبکی بیرون آمدم.»</p>
+                </blockquote>
+                <p class="slide__cite"><span class="slide__name">نگار ک.</span><span class="slide__role">مراجع نمایشی، لیزر موهای زائد</span></p>
+              </div>
+            </div>
+          </article>
+
+          <article class="slide" data-slide="2" role="group" aria-roledescription="اسلاید" aria-label="۳ از ۳" aria-hidden="true">
+            <img class="slide__img" src="assets/images/clinic-lounge.jpg" width="1100" height="1955" loading="lazy" decoding="async" alt="لانژ آرام و روشن با مبل منحنی و گیاهان، تصویر نمایشی">
+            <div class="slide__overlay" aria-hidden="true"></div>
+            <div class="slide__inner wrap">
+              <div class="slide__content">
+                <blockquote class="slide__quote">
+                  <p>«برنامهٔ مراقبت خانگی را ساده و مرحله‌به‌مرحله نوشتند؛ همین باعث شد راحت‌تر ادامه بدهم.»</p>
+                </blockquote>
+                <p class="slide__cite"><span class="slide__name">سارا م.</span><span class="slide__role">مراجع نمایشی، مراقبت پوست</span></p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="slider__controls wrap">
+          <button class="slider__btn" type="button" id="slider-prev" aria-label="نظر قبلی">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="slider__btn" type="button" id="slider-next" aria-label="نظر بعدی">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="slider__dots" role="group" aria-label="انتخاب نظر">
+            <button class="slider__dot is-active" type="button" data-slide-to="0" aria-label="نمایش نظر ۱" aria-current="true"></button>
+            <button class="slider__dot" type="button" data-slide-to="1" aria-label="نمایش نظر ۲"></button>
+            <button class="slider__dot" type="button" data-slide-to="2" aria-label="نمایش نظر ۳"></button>
+          </div>
+          <p class="slider__count" id="slider-count">۱ از ۳</p>
+        </div>
+        <p class="sr-only" id="slider-status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ===================== STATS ===================== -->
+    <section class="section stats" id="stats" tabindex="-1" aria-labelledby="stats-title">
+      <div class="wrap stats__grid">
+        <div class="stats__body">
+          <h2 class="stats__title" id="stats-title" data-reveal>لومیرا در یک نگاه</h2>
+          <dl class="stats__list">
+            <div class="stat" data-reveal>
+              <dt class="stat__figure" data-count-to="8" data-suffix=" سال">۸ سال</dt>
+              <dd class="stat__text">سال تجربهٔ نمایشی در مراقبت‌های پوست، لیزر و زیبایی</dd>
+            </div>
+            <div class="stat" data-reveal style="--delay: 70ms">
+              <dt class="stat__figure" data-count-to="2400" data-suffix="+">۲٬۴۰۰+</dt>
+              <dd class="stat__text">جلسهٔ درمان نمایشی که در سال گذشته ثبت شده است</dd>
+            </div>
+            <div class="stat" data-reveal style="--delay: 140ms">
+              <dt class="stat__figure" data-count-to="96" data-suffix="٪">۹۶٪</dt>
+              <dd class="stat__text">رضایت مراجعان نمایشی از آرامش و نظم کلینیک</dd>
+            </div>
+            <div class="stat" data-reveal style="--delay: 210ms">
+              <dt class="stat__figure" data-count-to="4.9" data-decimals="1" data-suffix=" از ۵">۴٫۹ از ۵</dt>
+              <dd class="stat__text">میانگین امتیاز نظرات نمایشی از پنج</dd>
+            </div>
+          </dl>
+          <p class="stats__note" data-reveal>همهٔ اعداد این بخش نمایشی‌اند و از دادهٔ واقعی نمی‌آیند.</p>
+        </div>
+        <figure class="stats__photo" data-reveal style="--delay: 120ms">
+          <img src="assets/images/facial-massage.jpg" width="1000" height="667" loading="lazy" decoding="async" alt="ماساژ آرام صورت با پد پنبه‌ای، تصویر نمایشی">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section section--dark faq" id="faq" tabindex="-1" aria-labelledby="faq-title">
+      <div class="wrap faq__grid">
+        <div class="faq__content">
+          <h2 class="section-title" id="faq-title" data-reveal>پرسش‌های پرتکرار</h2>
+          <ul class="faq__facts" data-reveal style="--delay: 60ms">
+            <li>نشانی نمایشی: تهران، ولنجک، خیابان نمونه، پلاک ۱۲</li>
+            <li>پذیرش نمایشی: شنبه تا چهارشنبه، ۱۰ تا ۲۰</li>
+            <li>دسترسی نمایشی: پنج دقیقه پیاده از ایستگاه مترو نمونه</li>
+          </ul>
+
+          <div class="faq__list" data-reveal style="--delay: 100ms">
+            <details class="faq-item" name="faq" open>
+              <summary class="faq-item__q">
+                <span>آیا اطلاعات این وب‌سایت واقعی است؟</span>
+                <svg class="faq-item__icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </summary>
+              <div class="faq-item__a">
+                <p>نه. لومیرا یک پروژهٔ نمایشی طراحی وب است؛ نام پزشکان، خدمات، تعرفه‌ها، نظرات و آمار همگی ساختگی‌اند و هیچ نوبت واقعی ثبت نمی‌شود.</p>
+              </div>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary class="faq-item__q">
+                <span>چطور نوبت رزرو کنم؟</span>
+                <svg class="faq-item__icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </summary>
+              <div class="faq-item__a">
+                <p>روی دکمهٔ «رزرو نوبت» بزن و فرم کوتاه نمایشی را پر کن. این فرم اطلاعات را جایی ارسال نمی‌کند و فقط برای نشان‌دادن تجربهٔ کاربری است.</p>
+              </div>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary class="faq-item__q">
+                <span>لیزر موهای زائد چند جلسه نیاز دارد؟</span>
+                <svg class="faq-item__icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </summary>
+              <div class="faq-item__a">
+                <p>در این نمونه، ۴ تا ۶ جلسه با فاصلهٔ ۴ تا ۶ هفته در نظر گرفته شده است. تعداد واقعی جلسات به پوست، ناحیه و نظر پزشک بستگی دارد.</p>
+              </div>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary class="faq-item__q">
+                <span>آیا مشاورهٔ اولیه رایگان است؟</span>
+                <svg class="faq-item__icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </summary>
+              <div class="faq-item__a">
+                <p>در این نسخهٔ نمایشی، هزینهٔ مشاوره ۴۵۰٬۰۰۰ تومان (نمایشی) در نظر گرفته شده است. شرایط واقعی کلینیک باید پیش از انتشار مشخص شود.</p>
+              </div>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary class="faq-item__q">
+                <span>بعد از لیزر چه مراقبتی لازم است؟</span>
+                <svg class="faq-item__icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </summary>
+              <div class="faq-item__a">
+                <p>پوست را خنک نگه دار، چند روز از آفتاب مستقیم، سونا و استخر دوری کن و ضدآفتاب را جدی بگیر. توصیه‌های دقیق‌تر را پزشک بعد از جلسه توضیح می‌دهد.</p>
+              </div>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary class="faq-item__q">
+                <span>چگونه به کلینیک برسم؟</span>
+                <svg class="faq-item__icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </summary>
+              <div class="faq-item__a">
+                <p>نشانی نمایشی ما در ولنجک تهران است؛ پنج دقیقه پیاده از ایستگاه مترو نمونه. پارکینگ نمایشی هم در ضلع شمالی ساختمان در نظر گرفته شده است.</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="faq__actions" data-reveal>
+            <button class="btn btn--primary" type="button" data-open-booking>رزرو نوبت نمایشی</button>
+            <a class="text-link text-link--light" href="#contact">پرسش دیگری دارم</a>
+          </div>
+        </div>
+
+        <div class="faq__media" aria-hidden="false">
+          <img class="faq__tall" src="assets/images/corridor.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="راهروی شیشه‌ای و روشن کلینیک با گلدان سبز، تصویر نمایشی">
+          <img class="faq__square" src="assets/images/laser-device.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="دستگاه لیزر در اتاق درمان روشن، تصویر نمایشی">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="cta" id="start" tabindex="-1" aria-labelledby="cta-title">
+      <div class="cta__strip" aria-hidden="false">
+        <img src="assets/images/skin-treatment.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="مراقبت پوستی با دستگاه روی صورت مراجع، تصویر نمایشی">
+        <img src="assets/images/treatment-room.jpg" width="1000" height="1501" loading="lazy" decoding="async" alt="اتاق درمان آرام با تخت مرتب و آینه‌های گرد، تصویر نمایشی">
+        <img src="assets/images/laser-facial.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="جلسهٔ لیزر صورت با هندپیس سفید، تصویر نمایشی">
+      </div>
+      <div class="cta__band">
+        <div class="wrap cta__grid">
+          <div class="cta__body">
+            <h2 class="cta__title" id="cta-title" data-reveal>شروع آرام</h2>
+            <p class="cta__statement" data-reveal style="--delay: 70ms">اگر برای پوستت سؤالی داری، همین حالا <button class="cta__action" type="button" data-open-booking>یک مشاورهٔ نمایشی رزرو کن</button> و اولین قدم را آرام بردار.</p>
+            <p class="cta__notes" data-reveal style="--delay: 120ms">این صفحه نمایشی است؛ فرم فقط تجربهٔ سایت را نشان می‌دهد و هیچ نوبت واقعی ثبت نمی‌شود.<br>پاسخ‌دهی نمایشی: شنبه تا چهارشنبه، ۱۰ تا ۲۰.</p>
+          </div>
+          <figure class="cta__portrait" data-reveal style="--delay: 160ms">
+            <img src="assets/images/advisor.jpg" width="700" height="1050" loading="lazy" decoding="async" alt="پرترهٔ نمایشی مشاور پذیرش لومیرا با روپوش سفید و لبخند">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section contact" id="contact" tabindex="-1" aria-labelledby="contact-title">
+      <div class="wrap contact__grid">
+        <p class="contact__sentence" data-reveal>برای پرسش دربارهٔ خدمات، تعرفه‌ها یا همکاری، پیام بده؛ مشتاق شنیدنیم.</p>
+        <figure class="contact__photo" data-reveal style="--delay: 100ms">
+          <img src="assets/images/clinic-lounge.jpg" width="1100" height="1955" loading="lazy" decoding="async" alt="گوشهٔ آرام پذیرش با مبل منحنی سفید و گیاهان سبز، تصویر نمایشی">
+        </figure>
+        <div class="contact__links" data-reveal style="--delay: 160ms">
+          <h2 class="contact__question" id="contact-title">چطور می‌توانیم کمک کنیم؟</h2>
+          <a class="text-link contact__email" href="mailto:hello@lumira.example" dir="ltr">hello@lumira.example</a>
+          <button class="text-link" type="button" data-open-booking>رزرو نوبت نمایشی</button>
+          <p class="contact__meta">تهران، ایران · پاسخ نمایشی تا یک روز کاری</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer" id="footer">
+    <div class="site-footer__grid">
+      <div class="site-footer__field">
+        <div class="site-footer__inner">
+          <a class="brand brand--footer" href="#home" aria-label="لومیرا، کلینیک زیبایی؛ بازگشت به ابتدای صفحه">
+            <svg class="brand__mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true" focusable="false">
+              <path d="M5 23a11 11 0 0 1 22 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M2.5 23h27" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="16" cy="23" r="2.1" fill="currentColor"/>
+            </svg>
+            <span class="brand__text">
+              <span class="brand__latin" lang="en" dir="ltr">LUMIRA</span>
+              <span class="brand__fa">کلینیک زیبایی</span>
+            </span>
+          </a>
+
+          <nav class="footer__menu" aria-label="ناوبری پانویس">
+            <a href="#services">خدمات زیبایی</a>
+            <a href="#laser">لیزر موهای زائد</a>
+            <a href="#doctors">پزشکان</a>
+            <a href="#gallery">گالری</a>
+            <a href="#pricing">تعرفهٔ خدمات</a>
+            <a href="#contact">تماس با ما</a>
+          </nav>
+
+          <div class="footer__blocks">
+            <div class="footer__block">
+              <h2 class="footer__heading">تماس</h2>
+              <p><a class="footer__link" href="mailto:hello@lumira.example" dir="ltr">hello@lumira.example</a></p>
+              <p><a class="footer__link" href="tel:+982100000000" dir="ltr">۰۲۱–۰۰۰۰ ۰۰۰۰</a> <span class="footer__tag">نمایشی</span></p>
+              <p>تهران، ولنجک، خیابان نمونه، پلاک ۱۲</p>
+            </div>
+            <div class="footer__block">
+              <h2 class="footer__heading">شبکه‌های اجتماعی</h2>
+              <p><button class="footer__link footer__demo" type="button" data-demo-toast="اینستاگرام لومیرا">اینستاگرام لومیرا</button> <span class="footer__tag">نمایشی</span></p>
+              <p><button class="footer__link footer__demo" type="button" data-demo-toast="تلگرام لومیرا">تلگرام لومیرا</button> <span class="footer__tag">نمایشی</span></p>
+              <p>شبکه‌های اجتماعی در این نسخه فعال نیستند.</p>
+            </div>
+          </div>
+
+          <div class="footer__legal">
+            <p>© ۱۴۰۵ کلینیک زیبایی لومیرا · پروژهٔ نمایشی. تمام خدمات، پزشکان، تعرفه‌ها و نظرات ساختگی‌اند.</p>
+            <p>تصاویر از Pexels هستند (Rasul Abdurahimov، Zandatsu، Konrads Photos، Polina Tankilevitch و سایر عکاسان)؛ فهرست کامل در README آمده است. <a class="footer__link" href="https://www.pexels.com/license/" rel="noopener">مجوز Pexels</a></p>
+          </div>
+        </div>
+      </div>
+
+      <figure class="site-footer__photo">
+        <img src="assets/images/hero-portrait.jpg" width="1200" height="1800" loading="lazy" decoding="async" alt="پرترهٔ نمایشی زنی با پوست شفاف و لباس سفید · تصویر بزرگ پایانی">
+      </figure>
+    </div>
+  </footer>
+
+  <button class="to-top" id="back-to-top" type="button" aria-label="بازگشت به بالای صفحه">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div class="toast-region" id="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ===================== SERVICE DIALOG ===================== -->
+  <dialog class="modal" id="service-dialog" aria-labelledby="service-dialog-title">
+    <div class="modal__panel modal__panel--service">
+      <button class="modal__close" type="button" data-close-dialog aria-label="بستن پنجره">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <div class="service-modal__media">
+        <img id="service-dialog-img" src="assets/images/fallback.svg" width="1000" height="667" alt="" decoding="async">
+      </div>
+      <div class="service-modal__body">
+        <h2 class="modal__title" id="service-dialog-title">جزئیات خدمت</h2>
+        <p class="service-modal__tagline" id="service-dialog-tagline"></p>
+        <dl class="service-modal__meta" id="service-dialog-meta"></dl>
+        <p class="service-modal__desc" id="service-dialog-desc"></p>
+        <h3 class="modal__subtitle">شامل چه چیزهایی است؟</h3>
+        <ul class="service-modal__list" id="service-dialog-includes"></ul>
+        <div class="service-modal__notes">
+          <p><strong>مناسب برای:</strong> <span id="service-dialog-suitable"></span></p>
+          <p><strong>مراقبت بعد از جلسه:</strong> <span id="service-dialog-aftercare"></span></p>
+        </div>
+        <p class="service-modal__disclaimer" id="service-dialog-note"></p>
+        <div class="modal__actions">
+          <button class="btn btn--primary" type="button" id="service-dialog-book">رزرو مشاورهٔ نمایشی</button>
+          <button class="btn btn--text" type="button" data-close-dialog>بستن</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===================== BOOKING DIALOG ===================== -->
+  <dialog class="modal" id="booking-dialog" aria-labelledby="booking-title">
+    <div class="modal__panel modal__panel--booking">
+      <button class="modal__close" type="button" data-close-dialog aria-label="بستن پنجره">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+
+      <div id="booking-content">
+        <h2 class="modal__title" id="booking-title">رزرو نوبت نمایشی</h2>
+        <p class="modal__lead">این فرم فقط نمایشی است؛ هیچ نوبت واقعی ثبت نمی‌شود و اطلاعات جایی ارسال نمی‌گردد.</p>
+
+        <form class="form" id="booking-form" novalidate>
+          <div class="form__row">
+            <div class="field">
+              <label class="field__label" for="bk-name">نام و نام خانوادگی</label>
+              <input class="field__control" id="bk-name" name="name" type="text" autocomplete="name" placeholder="مثلاً سارا محمدی" required aria-describedby="bk-name-error">
+              <p class="field__error" id="bk-name-error" hidden></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="bk-phone">شمارهٔ موبایل</label>
+              <input class="field__control field__control--ltr" id="bk-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="۰۹۱۲۱۲۳۴۵۶۷" dir="ltr" required aria-describedby="bk-phone-error">
+              <p class="field__error" id="bk-phone-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label class="field__label" for="bk-service">خدمت مورد نظر</label>
+              <select class="field__control" id="bk-service" name="service">
+                <option value="facial">مراقبت و آبرسانی پوست</option>
+                <option value="rejuvenation">جوان‌سازی و رفع لک</option>
+                <option value="laser">لیزر موهای زائد</option>
+                <option value="body">مراقبت پوست بدن</option>
+                <option value="consult" selected>مشاوره و طراحی درمان</option>
+                <option value="massage">ماساژ صورت و گردن</option>
+                <option value="unsure">هنوز مطمئن نیستم</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field__label" for="bk-day">روز پیشنهادی</label>
+              <select class="field__control" id="bk-day" name="day">
+                <option value="شنبه">شنبه</option>
+                <option value="یک‌شنبه">یک‌شنبه</option>
+                <option value="دوشنبه">دوشنبه</option>
+                <option value="سه‌شنبه">سه‌شنبه</option>
+                <option value="چهارشنبه">چهارشنبه</option>
+                <option value="فرقی نمی‌کند" selected>فرقی نمی‌کند</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label class="field__label" for="bk-time">بازهٔ زمانی مورد نظر</label>
+              <select class="field__control" id="bk-time" name="time">
+                <option value="صبح (۱۰ تا ۱۳)">صبح (۱۰ تا ۱۳)</option>
+                <option value="عصر (۱۶ تا ۲۰)">عصر (۱۶ تا ۲۰)</option>
+                <option value="فرقی نمی‌کند" selected>فرقی نمی‌کند</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field__label" for="bk-note">توضیح کوتاه (اختیاری)</label>
+              <input class="field__control" id="bk-note" name="note" type="text" maxlength="120" placeholder="مثلاً پوست حساس دارم">
+            </div>
+          </div>
+
+          <div class="field field--check">
+            <label class="check" for="bk-consent">
+              <input class="check__input" id="bk-consent" name="consent" type="checkbox" required aria-describedby="bk-consent-error">
+              <span>می‌دانم این فرم نمایشی است و نوبت واقعی ثبت نمی‌شود.</span>
+            </label>
+            <p class="field__error" id="bk-consent-error" hidden></p>
+          </div>
+
+          <p class="form__status" id="bk-status" role="alert" hidden></p>
+
+          <div class="modal__actions">
+            <button class="btn btn--primary" type="submit">ثبت درخواست نمایشی</button>
+            <button class="btn btn--text" type="button" data-close-dialog>انصراف</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="booking-success" id="booking-success" hidden>
+        <span class="booking-success__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <h3 class="booking-success__title" id="booking-success-title" tabindex="-1">درخواست نمایشی ثبت شد</h3>
+        <p class="booking-success__text">این فقط یک تأیید نمایشی است: هیچ اطلاعاتی ارسال نشد و نوبت واقعی ثبت نشد. کد نمایشی: <strong id="booking-code" dir="ltr">LMR-0000</strong></p>
+        <p class="booking-success__text" id="booking-summary"></p>
+        <div class="modal__actions">
+          <button class="btn btn--primary" type="button" data-close-dialog>بستن</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <dialog class="lightbox" id="lightbox" aria-label="نمایش تصویر گالری">
+    <div class="lightbox__inner">
+      <button class="lightbox__close" type="button" data-lightbox-close aria-label="بستن گالری">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="lightbox__nav lightbox__nav--prev" type="button" data-lightbox-prev aria-label="تصویر قبلی">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <figure class="lightbox__figure">
+        <img id="lightbox-img" src="assets/images/fallback.svg" width="1000" height="667" alt="" decoding="async">
+        <figcaption class="lightbox__caption">
+          <span class="lightbox__title" id="lightbox-title"></span>
+          <span class="lightbox__note">تصویر نمایشی از Pexels</span>
+        </figcaption>
+      </figure>
+      <button class="lightbox__nav lightbox__nav--next" type="button" data-lightbox-next aria-label="تصویر بعدی">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <p class="lightbox__count" id="lightbox-count" aria-live="polite">۱ از ۸</p>
+    </div>
+  </dialog>
+
+  <script src="js/services.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

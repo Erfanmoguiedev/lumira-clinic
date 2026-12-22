@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="تصویر نمایشی در دسترس نیست">
+  <rect width="1200" height="800" fill="#EAE2D7"/>
+  <g fill="none" stroke="#B49A72" stroke-width="10" stroke-linecap="round">
+    <path d="M520 430a80 80 0 0 1 160 0"/>
+    <path d="M500 430h200"/>
+  </g>
+  <circle cx="600" cy="430" r="14" fill="#6F5A3A"/>
+  <text x="600" y="520" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="34" fill="#544E45" direction="rtl">تصویر نمایشی در دسترس نیست</text>
+</svg>

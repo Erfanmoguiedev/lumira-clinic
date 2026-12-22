@@ -1,0 +1,23 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local design/QA notes and test artifacts (not part of the deliverable)
+.taste-skill/
+shots/
+screenshots/
+test-output*.txt
+
+# Dependencies (not used by this static project)
+node_modules/
